@@ -1,1 +1,1 @@
-Welcome to the ilkom2017bot wiki!
+Silahkan lihat di menu ya.
