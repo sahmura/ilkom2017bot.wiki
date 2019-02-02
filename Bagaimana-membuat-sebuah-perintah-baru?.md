@@ -10,7 +10,7 @@ Hal-hal yang perlu dipahami adalah
 #Mengambil data json
 Karena ini menggunakan bahasa PHP, berikut cara mengambil data json.
 
-```
+```php
 $datajson = file_get_contents('url json');
 $dataarray = json_decode($datajson, true);
 ```
@@ -21,21 +21,21 @@ $dataarray = json_decode($datajson, true);
 # Array asosiatif
 Array atau larik adalah sekumpulan data yang kita ambil tadi. Misalkan ada data json seperti di bawah ini.
 
-```
+```json
 {
     "status": "sukses",
     "Judul": "Belajar PHP dasar",
-    "Data": [
+    "Data": {
                "Tanggal": "29 Januari 2019",
                "Konten": "Isi konten",
-            ],
+            },
     "Penulis": "Khoerul Umam",
 }
 ```
 Nah kita bisa mengambil data di atas jika kita sudah `file_get_contents` dan `json_decode`
 Berikut caranya.
 
-```
+```php
 $datajson = file_get_contents('url json');
 $dataarray = json_decode($datajson, true);
 
@@ -54,7 +54,7 @@ Setelah itu buat file bernama perintah yang akan dibuat. Misalkan kita akan memb
 
 Isi file itu dengan kode di bawah ini (berdasarkan aturan dari bot library nya)
 
-```
+```php
 <?php
 
 namespace Longman\TelegramBot\Commands\UserCommands;
